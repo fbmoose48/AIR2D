@@ -614,7 +614,7 @@ C-----END PROGRAM
       IF(IMODE.EQ.4) THEN   
        STOP   
       END IF   
- 100  FORMAT(///////////////,T25,'AIR2D (Version 1.0)')   
+ 100  FORMAT(///////////////,T25,'AIR2D (Version 3.1)')   
  101  FORMAT(T25,'=====  =========== ')   
  102  FORMAT(/,T25,'by   CRAIG JOSS')   
  103  FORMAT(T25,'     ARTHUR BAEHR')   
