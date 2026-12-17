@@ -614,7 +614,7 @@ C-----END PROGRAM
       IF(IMODE.EQ.4) THEN   
        STOP   
       END IF   
- 100  FORMAT(///////////////,T25,'AIR2D (Version 1.0)')   
+ 100  FORMAT(///////////////,T25,'AIR2D (Version 3.1)')   
  101  FORMAT(T25,'=====  =========== ')   
  102  FORMAT(/,T25,'by   CRAIG JOSS')   
  103  FORMAT(T25,'     ARTHUR BAEHR')   
@@ -766,7 +766,7 @@ C
        END IF   
        READ (8,123,IOSTAT=K1,ERR=402,END=403)NR,IOP1,IOP2,IU1(1),   
      1       IU1(2),IU1(3),IU1(4),IU1(5),IU1(6),IU1(7)   
-       IF((ISEL1.NE.4).AND.(NR.GT.20)) THEN   
+       IF((ISEL1.NE.4).AND.(NR.GT.10)) THEN   
         WRITE(IOUT,108)   
         WRITE(IOUT,109)   
         STOP   
